@@ -2,17 +2,16 @@
 
 - **Assignment Title:** Build and Deploy a Fully Functional Minimum Viable Product (MVP) of a Web Application Using AI-Assisted Development Tools
 - **Project Name:** Muhammad Muiz — Developer & IT Support Portfolio with AI Assistant
-- **Live Website URL:** *Pending Vercel Deployment* — Not yet deployed/verified on Vercel (please deploy from your GitHub repository on Vercel and paste the live `https://*.vercel.app` URL here before submitting).
+- **Live Website URL:** https://muiz-portfolio-one.vercel.app
 - **GitHub Repository URL:** https://github.com/muiz567489-netizen/muiz-portfolio
 
 ---
 
-## Component & Verification Status
+## Live Deployment Verification Status (`https://muiz-portfolio-one.vercel.app`)
 
-| Component | Status | Verification Details |
+| Component | Live Status | Verified Live Test Results |
 | --- | --- | --- |
-| **Frontend (Next.js 15 + React 19)** | **Verified** | `npm run typecheck` (`tsc --noEmit`) and `npm run build` passed with 0 errors. `GET /` and `GET /test-supabase` returned HTTP `200` on local production server (`next start`). |
-| **Backend APIs (`/api/chat`, `/api/contact`)** | **Verified** | Both routes built and tested against the live local production server. Server-side validation and error handling confirmed. |
-| **Supabase Database (`portfolio_messages`)** | **Verified** | `POST /api/contact` returned `{"success":true,"message":"Thank you! Your message has been sent successfully."}` and inserted into `public.portfolio_messages`. RLS policies active (`SELECT` restricted for `anon`). Existing Kanban tables untouched. |
-| **OpenRouter AI Chatbot (`/api/chat`)** | **Verified** | `POST /api/chat` returned an accurate, profile-grounded AI response from the OpenRouter API using server-side `OPENROUTER_API_KEY`. |
-| **Live Vercel Deployment** | **Pending** | No `.vercel` project link or verified live Vercel URL was found in the workspace. Deploy on Vercel with `OPENROUTER_API_KEY`, `NEXT_PUBLIC_SUPABASE_URL`, and `NEXT_PUBLIC_SUPABASE_ANON_KEY` configured, then verify the live URL. |
+| **Frontend (Next.js 15 + React 19)** | **Verified Live** | `GET https://muiz-portfolio-one.vercel.app/` returned HTTP `200` and rendered Muhammad Muiz's portfolio. |
+| **OpenRouter AI Chatbot (`/api/chat`)** | **Verified Live** | `POST https://muiz-portfolio-one.vercel.app/api/chat` returned an AI-generated, profile-grounded response via OpenRouter API. |
+| **Backend Contact API (`/api/contact`)** | **Action Needed on Vercel** | `POST https://muiz-portfolio-one.vercel.app/api/contact` returned HTTP `500` (`"Contact service is not configured on the server."`) because `NEXT_PUBLIC_SUPABASE_URL` and/or `NEXT_PUBLIC_SUPABASE_ANON_KEY` are not yet active in the Vercel deployment environment. |
+| **Supabase Database (`portfolio_messages`)** | **Action Needed on Vercel** | `GET https://muiz-portfolio-one.vercel.app/test-supabase` returned HTTP `200` without a successful connection message (`Connected: False`). Database persistence was verified locally, and will work live as soon as `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` are added in Vercel and redeployed. |

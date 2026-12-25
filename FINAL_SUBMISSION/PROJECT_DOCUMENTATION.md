@@ -28,7 +28,7 @@
 | **Styling** | Tailwind CSS v4, Lucide React icons |
 | **Database** | Supabase (PostgreSQL + Row Level Security) |
 | **AI Provider** | OpenRouter API (`@openrouter/sdk`) |
-| **Hosting / Version Control** | GitHub (`muiz567489-netizen/muiz-portfolio`), Vercel (Deployment target) |
+| **Hosting / Version Control** | GitHub (`muiz567489-netizen/muiz-portfolio`), Vercel (`https://muiz-portfolio-one.vercel.app`) |
 
 ---
 
